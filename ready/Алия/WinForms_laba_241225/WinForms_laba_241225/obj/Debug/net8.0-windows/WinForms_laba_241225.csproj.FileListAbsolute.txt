@@ -1,0 +1,17 @@
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\bin\Debug\net8.0-windows\WinForms_laba_241225.exe
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\bin\Debug\net8.0-windows\WinForms_laba_241225.deps.json
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\bin\Debug\net8.0-windows\WinForms_laba_241225.runtimeconfig.json
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\bin\Debug\net8.0-windows\WinForms_laba_241225.dll
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\bin\Debug\net8.0-windows\WinForms_laba_241225.pdb
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.Form1.resources
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.csproj.GenerateResource.cache
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.AssemblyInfoInputs.cache
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.AssemblyInfo.cs
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.csproj.CoreCompileInputs.cache
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.dll
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\refint\WinForms_laba_241225.dll
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.pdb
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.genruntimeconfig.cache
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\ref\WinForms_laba_241225.dll
+C:\Users\miniy\source\repos\WinForms_laba_241225\WinForms_laba_241225\obj\Debug\net8.0-windows\WinForms_laba_241225.Properties.Resources.resources

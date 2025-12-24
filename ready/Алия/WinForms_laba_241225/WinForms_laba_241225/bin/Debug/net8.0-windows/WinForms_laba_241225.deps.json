@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WinForms_laba_241225/1.0.0": {
+        "runtime": {
+          "WinForms_laba_241225.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WinForms_laba_241225/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
